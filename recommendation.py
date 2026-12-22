@@ -1,11 +1,3 @@
-"""
-CareerPath AI - recommendation engine (Level 2 Cosine Similarity code, moved out of the notebook).
-
-The logic is the same as in CareerPath_AI_Level2_Cosine.ipynb. The only changes:
-  * print() calls were replaced by return values, so the web app can show them;
-  * everything is loaded once when this file is imported;
-  * get_recommendations() was added as the single entry point for app.py.
-"""
 import os
 import difflib
 
@@ -15,9 +7,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 
 DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "career_dataset.csv")
 
-# ----------------------------------------------------------------------------
-# 1. Load, clean and validate the O*NET dataset (Level 1, cells 4-6)
-# ----------------------------------------------------------------------------
+
 SKILL_GROUPS = ["Essential Skill", "Transferable Skill", "Knowledge", "Software Skill"]
 SHORT_GROUP = {"Essential Skill": "Essential", "Transferable Skill": "Transferable",
                "Knowledge": "Knowledge", "Software Skill": "Software"}
@@ -29,9 +19,6 @@ for col in ["onet_code", "career", "skill_name", "skill_type", "skill_group", "o
 df = df.drop_duplicates().dropna(subset=["skill_name", "required_level", "weight"])
 assert set(df["skill_group"]) == set(SKILL_GROUPS), "Unexpected skill groups in the dataset"
 
-# ----------------------------------------------------------------------------
-# 2. Lookup tables (Level 1, cell 7 and 9)
-# ----------------------------------------------------------------------------
 interest_cols = [c for c in df.columns if c.startswith("interest_")]
 career_table = (df[["onet_code", "career"]].drop_duplicates()
                 .rename(columns={"career": "title"}).sort_values("onet_code").reset_index(drop=True))
@@ -44,9 +31,6 @@ reqs_by_career = {code: grp for code, grp in career_skills.groupby("onet_code")}
 skill_catalog = (career_skills[["skill_name", "skill_type", "skill_group", "onet_name"]]
                  .drop_duplicates().sort_values(["skill_group", "skill_name"]).reset_index(drop=True))
 
-# ----------------------------------------------------------------------------
-# 3. Student profile (Level 1, cell 10 - the input widgets now live in app.py)
-# ----------------------------------------------------------------------------
 EDUCATION_MENU = {   # menu number -> (label, O*NET education category 1-12)
     "1": ("High school diploma", 2),
     "2": ("Some college / currently studying", 4),
@@ -120,7 +104,7 @@ def build_student_profile(education_key=None, skill_lines=None, interest_keys=No
 
 
 # ----------------------------------------------------------------------------
-# 4. Feature vectors (Level 2, cell 11)
+# 4. Feature vectors 
 # ----------------------------------------------------------------------------
 BLOCKS = SKILL_GROUPS + ["Interests"]
 block_features = {g: sorted(skill_catalog.loc[skill_catalog["skill_group"] == g, "skill_name"]) for g in SKILL_GROUPS}
@@ -142,7 +126,7 @@ def student_vectors(student):
 
 
 # ----------------------------------------------------------------------------
-# 5. Cosine Similarity scoring (Level 2, cell 12)
+# 5. Cosine Similarity scoring 
 # ----------------------------------------------------------------------------
 BLOCK_WEIGHTS = {"Essential Skill": 0.15, "Transferable Skill": 0.15, "Knowledge": 0.20,
                  "Software Skill": 0.20, "Interests": 0.15}
@@ -208,7 +192,7 @@ def score_all_careers(student):
 
 
 # ----------------------------------------------------------------------------
-# 6. Ranking and explanations (Level 2, cells 13-14)
+# 6. Ranking and explanations 
 # ----------------------------------------------------------------------------
 def rank_careers(student):
     """Returns scored careers, best first. Empty list if the student has no valid skills."""
