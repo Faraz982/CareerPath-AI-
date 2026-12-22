@@ -1,0 +1,916 @@
+onet_code,skill_name,skill_type,skill_group,onet_name,importance,level,required_level,weight,hot_technology,career,interest_artistic,interest_conventional,interest_enterprising,interest_investigative,interest_realistic,interest_social,typical_education_category
+15-1211.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.63,6.0,4.29,4.63,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,3.7,3.92,2.8,3.7,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Speaking,O*NET Skill,Essential Skill,Speaking,4.0,4.0,2.86,4.0,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.88,4.5,3.21,3.88,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,4.0,2.86,3.75,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.75,4.0,2.86,3.75,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.75,4.0,2.86,3.75,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.75,4.12,2.94,3.75,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.62,4.0,2.86,3.62,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.62,4.12,2.94,3.62,,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,4.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1211.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Computer Systems Analysts,1.98,5.93,2.23,6.39,3.27,1.91,5
+15-1212.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.35,5.97,4.26,4.35,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,English Language,O*NET Knowledge,Knowledge,English Language,4.26,4.2,3.0,4.26,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Administration and Management,O*NET Knowledge,Knowledge,Administration and Management,3.68,3.79,2.71,3.68,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.64,3.88,2.77,3.64,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,3.64,3.95,2.82,3.64,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.12,2.94,4.0,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,4.12,2.94,3.88,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,3.88,2.77,3.75,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.75,3.62,2.59,3.75,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.62,3.75,2.68,3.62,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Writing,O*NET Skill,Essential Skill,Writing,3.5,3.75,2.68,3.5,,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1212.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Information Security Analysts,1.34,6.08,2.85,5.4,3.56,2.11,6
+15-1221.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.57,6.11,4.36,4.57,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.06,5.43,3.88,4.06,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.95,4.84,3.46,3.95,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,English Language,O*NET Knowledge,Knowledge,English Language,3.89,4.47,3.19,3.89,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.25,3.04,4.0,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,4.0,4.38,3.13,4.0,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,4.0,4.62,3.3,4.0,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,4.12,2.94,3.75,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.75,4.5,3.21,3.75,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.75,4.38,3.13,3.75,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Programming,O*NET Skill,Transferable Skill,Programming,3.62,4.5,3.21,3.62,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.62,4.88,3.49,3.62,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.5,4.88,3.49,3.5,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.5,4.12,2.94,3.5,,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,PyTorch,O*NET Technology,Software Skill,PyTorch,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,R,O*NET Technology,Software Skill,R,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Scikit-learn,O*NET Technology,Software Skill,Scikit-learn,,,3.0,4.0,0.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,TensorFlow,O*NET Technology,Software Skill,TensorFlow,,,3.0,4.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,pandas,O*NET Technology,Software Skill,pandas,,,3.0,4.0,0.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1221.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Computer and Information Research Scientists,2.95,4.8,2.49,7.0,3.74,2.0,6
+15-1231.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.96,6.58,4.7,4.96,,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,3.79,4.69,3.35,3.79,,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.75,3.75,2.68,3.75,,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.5,3.62,2.59,3.5,,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,Python,O*NET Technology,Software Skill,Python,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1231.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,3.0,1.0,Computer Network Support Specialists,1.0,5.45,2.64,4.61,4.38,2.28,6
+15-1241.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.68,6.05,4.32,4.68,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,4.25,5.0,3.57,4.25,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,4.25,5.0,3.57,4.25,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,English Language,O*NET Knowledge,Knowledge,English Language,3.8,4.05,2.89,3.8,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.12,4.12,2.94,4.12,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.12,2.94,4.0,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.12,2.94,3.88,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Programming,O*NET Skill,Transferable Skill,Programming,3.88,3.62,2.59,3.88,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.88,3.88,2.77,3.88,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,3.88,2.77,3.75,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.75,4.0,2.86,3.75,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.75,3.88,2.77,3.75,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Writing,O*NET Skill,Essential Skill,Writing,3.62,3.75,2.68,3.62,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.5,3.88,2.77,3.5,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Coordination,O*NET Skill,Transferable Skill,Coordination,3.5,3.62,2.59,3.5,,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1241.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Computer Network Architects,2.25,5.06,3.2,5.28,4.04,2.17,6
+15-1242.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.79,6.11,4.36,4.79,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,English Language,O*NET Knowledge,Knowledge,English Language,3.96,4.15,2.96,3.96,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,3.93,4.75,3.39,3.93,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,3.55,4.63,3.31,3.55,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,3.54,3.33,2.38,3.54,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.51,4.31,3.08,3.51,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,4.0,2.86,3.88,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.12,2.94,3.88,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,3.88,2.77,3.75,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.75,4.25,3.04,3.75,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.75,4.0,2.86,3.75,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.5,4.12,2.94,3.5,,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,4.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1242.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Database Administrators,1.2,6.61,2.94,4.83,2.83,2.29,6
+15-1243.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.3,6.0,4.29,4.3,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.95,5.19,3.71,3.95,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Design,O*NET Knowledge,Knowledge,Design,3.71,4.67,3.34,3.71,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,3.67,4.81,3.44,3.67,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,3.88,2.77,3.88,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.88,4.12,2.94,3.88,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.0,2.86,3.88,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.88,3.88,2.77,3.88,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.75,3.75,2.68,3.75,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.5,3.75,2.68,3.5,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.5,3.88,2.77,3.5,,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,4.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1243.00,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Database Architects,2.16,6.12,2.68,5.63,2.63,1.91,6
+15-1244.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.63,5.76,4.11,4.63,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,3.57,4.45,3.18,3.57,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,4.0,4.0,2.86,4.0,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,4.0,4.12,2.94,4.0,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,4.0,4.0,2.86,4.0,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,4.0,4.38,3.13,4.0,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Troubleshooting,O*NET Skill,Transferable Skill,Troubleshooting,4.0,4.12,2.94,4.0,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,4.0,2.86,3.88,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.88,4.0,2.86,3.88,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.88,4.0,2.86,3.88,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.0,2.86,3.88,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Operations Monitoring,O*NET Skill,Transferable Skill,Operations Monitoring,3.5,3.75,2.68,3.5,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Programming,O*NET Skill,Transferable Skill,Programming,3.5,3.75,2.68,3.5,,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1244.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Network and Computer Systems Administrators,1.0,6.18,3.46,4.04,4.19,2.22,5
+15-1251.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.87,6.16,4.4,4.87,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,3.53,4.54,3.24,3.53,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Programming,O*NET Skill,Transferable Skill,Programming,4.75,4.88,3.49,4.75,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,4.0,2.86,3.75,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.75,3.88,2.77,3.75,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.75,3.88,2.77,3.75,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Quality Control Analysis,O*NET Skill,Transferable Skill,Quality Control Analysis,3.5,3.5,2.5,3.5,,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,C#,O*NET Technology,Software Skill,C#,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,R,O*NET Technology,Software Skill,R,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1251.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Computer Programmers,2.51,5.92,2.09,5.1,3.37,1.98,6
+15-1252.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.75,6.23,4.45,4.75,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,3.57,4.55,3.25,3.57,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,3.56,4.12,2.94,3.56,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Programming,O*NET Skill,Transferable Skill,Programming,4.0,4.12,2.94,4.0,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,4.12,2.94,3.88,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.62,3.75,2.68,3.62,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.5,3.62,2.59,3.5,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.5,4.25,3.04,3.5,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.5,3.88,2.77,3.5,,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,C,O*NET Technology,Software Skill,C,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,C#,O*NET Technology,Software Skill,C#,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,React,O*NET Technology,Software Skill,React,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,PyTorch,O*NET Technology,Software Skill,PyTorch,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1252.00,TensorFlow,O*NET Technology,Software Skill,TensorFlow,,,3.0,3.0,1.0,Software Developers,2.37,5.62,1.87,6.05,3.61,1.81,6
+15-1253.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.41,5.47,3.91,4.41,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,English Language,O*NET Knowledge,Knowledge,English Language,3.79,4.09,2.92,3.79,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.12,2.94,4.0,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,4.0,2.86,3.88,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,3.88,2.77,3.88,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.88,4.0,2.86,3.88,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Writing,O*NET Skill,Essential Skill,Writing,3.75,3.88,2.77,3.75,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.62,3.75,2.68,3.62,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Programming,O*NET Skill,Transferable Skill,Programming,3.62,3.75,2.68,3.62,,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,C#,O*NET Technology,Software Skill,C#,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1253.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Software Quality Assurance Analysts and Testers,1.69,5.67,1.57,5.76,3.8,1.53,6
+15-1254.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.38,5.75,4.11,4.38,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,English Language,O*NET Knowledge,Knowledge,English Language,3.54,4.0,2.86,3.54,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Programming,O*NET Skill,Transferable Skill,Programming,4.12,4.25,3.04,4.12,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.75,3.88,2.77,3.75,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.62,4.0,2.86,3.62,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.62,3.62,2.59,3.62,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Operations Analysis,O*NET Skill,Transferable Skill,Operations Analysis,3.62,4.0,2.86,3.62,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.5,3.62,2.59,3.5,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.5,3.5,2.5,3.5,,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,C#,O*NET Technology,Software Skill,C#,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,React,O*NET Technology,Software Skill,React,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1254.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Web Developers,3.13,5.03,2.96,5.01,2.98,2.22,6
+15-1255.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,3.96,5.54,3.96,3.96,,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,English Language,O*NET Knowledge,Knowledge,English Language,3.84,4.95,3.54,3.84,,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,3.57,4.36,3.11,3.57,,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.75,3.75,2.68,3.75,,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.5,3.5,2.5,3.5,,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.5,3.38,2.41,3.5,,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,4.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,4.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,React,O*NET Technology,Software Skill,React,,,3.0,4.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Python,O*NET Technology,Software Skill,Python,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1255.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Web and Digital Interface Designers,4.48,4.4,3.13,4.88,2.59,2.2,6
+15-1299.04,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.95,6.55,4.68,4.95,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,4.15,5.2,3.71,4.15,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.95,5.1,3.64,3.95,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,English Language,O*NET Knowledge,Knowledge,English Language,3.8,4.2,3.0,3.8,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,3.75,4.25,3.04,3.75,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.38,4.38,3.13,4.38,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.5,3.21,4.0,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Writing,O*NET Skill,Essential Skill,Writing,4.0,4.12,2.94,4.0,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,4.0,2.86,3.88,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,3.88,2.77,3.88,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Programming,O*NET Skill,Transferable Skill,Programming,3.88,4.12,2.94,3.88,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.62,4.12,2.94,3.62,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.62,4.12,2.94,3.62,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.5,3.88,2.77,3.5,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.5,4.12,2.94,3.5,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.5,3.75,2.68,3.5,,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,C,O*NET Technology,Software Skill,C,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,C#,O*NET Technology,Software Skill,C#,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,3.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.04,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Penetration Testers,1.31,5.18,2.1,5.19,3.91,1.99,6
+15-1299.05,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.63,5.94,4.24,4.63,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,4.0,4.56,3.26,4.0,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,English Language,O*NET Knowledge,Knowledge,English Language,3.53,3.63,2.59,3.53,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.12,4.38,3.13,4.12,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.12,2.94,4.0,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,4.12,2.94,3.88,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.62,3.88,2.77,3.62,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Writing,O*NET Skill,Essential Skill,Writing,3.62,4.12,2.94,3.62,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Speaking,O*NET Skill,Essential Skill,Speaking,3.5,4.12,2.94,3.5,,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.05,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,3.0,1.0,Information Security Engineers,1.33,6.06,2.66,5.54,4.3,1.83,6
+15-1299.06,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.68,6.07,4.34,4.68,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Law and Government,O*NET Knowledge,Knowledge,Law and Government,3.72,4.27,3.05,3.72,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,English Language,O*NET Knowledge,Knowledge,English Language,3.7,4.59,3.28,3.7,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.75,3.75,2.68,3.75,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.5,3.5,2.5,3.5,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Speaking,O*NET Skill,Essential Skill,Speaking,3.5,3.75,2.68,3.5,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Writing,O*NET Skill,Essential Skill,Writing,3.5,3.88,2.77,3.5,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.5,3.38,2.41,3.5,,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.06,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Digital Forensics Analysts,1.69,6.03,2.71,6.11,3.2,1.65,6
+15-1299.07,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.53,6.38,4.56,4.53,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,4.27,6.19,4.42,4.27,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,3.67,5.06,3.61,3.67,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.12,2.94,4.0,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.75,3.75,2.68,3.75,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.75,4.0,2.86,3.75,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.62,4.0,2.86,3.62,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.5,3.62,2.59,3.5,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.5,3.75,2.68,3.5,,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Docker,O*NET Technology,Software Skill,Docker,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,React,O*NET Technology,Software Skill,React,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.07,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Blockchain Engineers,2.07,5.69,3.39,5.28,3.4,1.57,6
+15-1299.08,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.91,6.32,4.51,4.91,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,English Language,O*NET Knowledge,Knowledge,English Language,4.09,3.38,2.41,4.09,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Telecommunications,O*NET Knowledge,Knowledge,Telecommunications,3.95,4.41,3.15,3.95,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,3.86,4.55,3.25,3.86,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.77,4.45,3.18,3.77,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Active Listening,O*NET Skill,Essential Skill,Active Listening,4.0,4.0,2.86,4.0,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.0,2.86,4.0,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.0,2.86,4.0,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Speaking,O*NET Skill,Essential Skill,Speaking,3.88,4.0,2.86,3.88,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Writing,O*NET Skill,Essential Skill,Writing,3.88,4.0,2.86,3.88,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.88,4.0,2.86,3.88,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.88,4.12,2.94,3.88,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.75,4.0,2.86,3.75,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Operations Analysis,O*NET Skill,Transferable Skill,Operations Analysis,3.75,4.38,3.13,3.75,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.62,4.12,2.94,3.62,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.5,3.88,2.77,3.5,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Programming,O*NET Skill,Transferable Skill,Programming,3.5,4.25,3.04,3.5,,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,C,O*NET Technology,Software Skill,C,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Docker,O*NET Technology,Software Skill,Docker,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.08,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Computer Systems Engineers/Architects,1.88,5.76,3.03,5.46,4.1,2.1,3
+15-1299.09,English Language,O*NET Knowledge,Knowledge,English Language,4.29,4.62,3.3,4.29,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Customer and Personal Service,O*NET Knowledge,Knowledge,Customer and Personal Service,4.24,5.48,3.91,4.24,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.19,5.48,3.91,4.19,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Administration and Management,O*NET Knowledge,Knowledge,Administration and Management,4.0,4.57,3.26,4.0,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.58,4.29,3.06,3.58,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.12,4.25,3.04,4.12,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Active Listening,O*NET Skill,Essential Skill,Active Listening,4.0,4.0,2.86,4.0,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.0,2.86,4.0,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Writing,O*NET Skill,Essential Skill,Writing,4.0,4.0,2.86,4.0,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Coordination,O*NET Skill,Transferable Skill,Coordination,4.0,4.12,2.94,4.0,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Time Management,O*NET Skill,Transferable Skill,Time Management,4.0,3.88,2.77,4.0,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Speaking,O*NET Skill,Essential Skill,Speaking,3.88,4.0,2.86,3.88,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Management of Personnel Resources,O*NET Skill,Transferable Skill,Management of Personnel Resources,3.88,4.0,2.86,3.88,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.75,3.75,2.68,3.75,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.62,4.5,3.21,3.62,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.62,3.75,2.68,3.62,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.5,3.75,2.68,3.5,,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,CSS,O*NET Technology,Software Skill,Cascading style sheets CSS,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Node.js,O*NET Technology,Software Skill,Node.js,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Python,O*NET Technology,Software Skill,Python,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,React,O*NET Technology,Software Skill,React,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-1299.09,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Information Technology Project Managers,1.77,5.31,5.91,3.87,1.73,2.67,6
+15-2031.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.71,6.43,4.59,4.71,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.1,5.33,3.81,4.1,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,3.95,5.14,3.67,3.95,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Production and Processing,O*NET Knowledge,Knowledge,Production and Processing,3.71,4.48,3.2,3.71,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,English Language,O*NET Knowledge,Knowledge,English Language,3.57,4.05,2.89,3.57,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Mathematics (skill),O*NET Skill,Essential Skill,Mathematics,4.5,4.88,3.49,4.5,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,4.12,4.5,3.21,4.12,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,4.0,4.0,2.86,4.0,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.12,2.94,4.0,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.25,3.04,4.0,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Speaking,O*NET Skill,Essential Skill,Speaking,4.0,4.0,2.86,4.0,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Writing,O*NET Skill,Essential Skill,Writing,4.0,4.0,2.86,4.0,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.88,4.12,2.94,3.88,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.88,4.38,3.13,3.88,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.88,3.88,2.77,3.88,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Systems Evaluation,O*NET Skill,Transferable Skill,Systems Evaluation,3.88,4.25,3.04,3.88,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Operations Analysis,O*NET Skill,Transferable Skill,Operations Analysis,3.75,4.25,3.04,3.75,,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,4.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,4.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2031.00,R,O*NET Technology,Software Skill,R,,,3.0,3.0,1.0,Operations Research Analysts,2.18,5.76,3.14,6.26,1.9,2.02,8
+15-2041.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.67,6.24,4.46,4.67,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.19,5.57,3.98,4.19,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,English Language,O*NET Knowledge,Knowledge,English Language,3.9,4.81,3.44,3.9,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Mathematics (skill),O*NET Skill,Essential Skill,Mathematics,4.88,5.38,3.84,4.88,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.5,3.21,4.0,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.88,3.49,4.0,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,4.0,2.86,3.88,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.88,4.25,3.04,3.88,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.12,2.94,3.88,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.75,3.88,2.77,3.75,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Writing,O*NET Skill,Essential Skill,Writing,3.75,4.25,3.04,3.75,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Science,O*NET Skill,Essential Skill,Science,3.5,3.88,2.77,3.5,,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,R,O*NET Technology,Software Skill,R,,,3.0,4.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,4.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,3.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2041.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Statisticians,1.77,6.03,1.82,6.58,2.14,1.71,8
+15-2051.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.52,5.68,4.06,4.52,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.24,5.84,4.17,4.24,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Mathematics (skill),O*NET Skill,Essential Skill,Mathematics,4.38,5.0,3.57,4.38,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.25,4.62,3.3,4.25,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.88,4.62,3.3,3.88,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.75,4.12,2.94,3.75,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Programming,O*NET Skill,Transferable Skill,Programming,3.75,3.88,2.77,3.75,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.62,4.38,3.13,3.62,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.62,3.75,2.68,3.62,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.5,3.75,2.68,3.5,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Writing,O*NET Skill,Essential Skill,Writing,3.5,4.12,2.94,3.5,,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,NumPy,O*NET Technology,Software Skill,NumPy,,,3.0,4.0,0.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,PyTorch,O*NET Technology,Software Skill,PyTorch,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,R,O*NET Technology,Software Skill,R,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Scikit-learn,O*NET Technology,Software Skill,Scikit-learn,,,3.0,4.0,0.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,TensorFlow,O*NET Technology,Software Skill,TensorFlow,,,3.0,4.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,pandas,O*NET Technology,Software Skill,pandas,,,3.0,4.0,0.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Docker,O*NET Technology,Software Skill,Docker,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Keras,O*NET Technology,Software Skill,Keras,,,3.0,3.0,0.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Kubernetes,O*NET Technology,Software Skill,Kubernetes,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.00,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Data Scientists,2.61,5.39,1.71,6.98,2.17,1.66,6
+15-2051.01,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.29,5.41,3.86,4.29,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,3.82,4.67,3.34,3.82,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,English Language,O*NET Knowledge,Knowledge,English Language,3.77,4.41,3.15,3.77,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.25,3.04,4.0,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.88,4.12,2.94,3.88,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,4.0,2.86,3.88,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,3.88,4.25,3.04,3.88,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Speaking,O*NET Skill,Essential Skill,Speaking,3.88,4.0,2.86,3.88,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Writing,O*NET Skill,Essential Skill,Writing,3.75,4.0,2.86,3.75,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.62,4.0,2.86,3.62,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Mathematics (skill),O*NET Skill,Essential Skill,Mathematics,3.5,3.88,2.77,3.5,,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Power BI,O*NET Technology,Software Skill,Microsoft Power BI,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,R,O*NET Technology,Software Skill,R,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,4.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Apache Spark,O*NET Technology,Software Skill,Apache Spark,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Bash,O*NET Technology,Software Skill,Bash,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,C,O*NET Technology,Software Skill,C,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,C++,O*NET Technology,Software Skill,C++,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Jupyter Notebook,O*NET Technology,Software Skill,Jupyter Notebook,,,3.0,3.0,0.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Linux,O*NET Technology,Software Skill,Linux,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,MongoDB,O*NET Technology,Software Skill,MongoDB,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+15-2051.01,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Business Intelligence Analysts,1.93,5.79,4.42,5.41,1.24,1.85,6
+17-2061.00,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.71,6.5,4.64,4.71,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,4.66,6.38,4.56,4.66,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Design,O*NET Knowledge,Knowledge,Design,4.14,5.79,4.14,4.14,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.14,5.72,4.09,4.14,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,English Language,O*NET Knowledge,Knowledge,English Language,3.79,4.41,3.15,3.79,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.12,2.94,4.0,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.0,4.5,3.21,4.0,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,3.88,2.77,3.88,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Speaking,O*NET Skill,Essential Skill,Speaking,3.88,4.0,2.86,3.88,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Writing,O*NET Skill,Essential Skill,Writing,3.88,4.12,2.94,3.88,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.12,2.94,3.88,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.75,4.12,2.94,3.75,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.62,3.88,2.77,3.62,,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,C,O*NET Technology,Software Skill,C,,,3.0,4.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2061.00,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,3.0,1.0,Computer Hardware Engineers,1.83,5.37,1.98,5.56,5.69,1.82,6
+17-2199.08,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,4.79,6.13,4.38,4.79,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Design,O*NET Knowledge,Knowledge,Design,4.63,5.8,4.14,4.63,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.45,5.69,4.06,4.45,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Mechanical,O*NET Knowledge,Knowledge,Mechanical,4.21,5.63,4.02,4.21,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.2,5.5,3.93,4.2,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,English Language,O*NET Knowledge,Knowledge,English Language,4.0,4.27,3.05,4.0,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Physics,O*NET Knowledge,Knowledge,Physics,3.93,5.07,3.62,3.93,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Production and Processing,O*NET Knowledge,Knowledge,Production and Processing,3.7,3.93,2.81,3.7,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.62,3.3,4.0,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Active Listening,O*NET Skill,Essential Skill,Active Listening,3.88,4.0,2.86,3.88,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Monitoring,O*NET Skill,Essential Skill,Monitoring,3.88,3.88,2.77,3.88,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,3.88,4.88,3.49,3.88,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,3.88,4.12,2.94,3.88,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.88,4.12,2.94,3.88,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Systems Analysis,O*NET Skill,Transferable Skill,Systems Analysis,3.88,4.0,2.86,3.88,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.75,4.5,3.21,3.75,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Mathematics (skill),O*NET Skill,Essential Skill,Mathematics,3.75,4.62,3.3,3.75,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Writing,O*NET Skill,Essential Skill,Writing,3.75,3.88,2.77,3.75,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Operations Monitoring,O*NET Skill,Transferable Skill,Operations Monitoring,3.62,3.75,2.68,3.62,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Quality Control Analysis,O*NET Skill,Transferable Skill,Quality Control Analysis,3.62,4.25,3.04,3.62,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Time Management,O*NET Skill,Transferable Skill,Time Management,3.62,4.0,2.86,3.62,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Troubleshooting,O*NET Skill,Transferable Skill,Troubleshooting,3.62,3.88,2.77,3.62,,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,C,O*NET Technology,Software Skill,C,,,3.0,4.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Git,O*NET Technology,Software Skill,Git,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+17-2199.08,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,3.0,1.0,Robotics Engineers,1.79,4.48,1.79,5.61,6.18,1.49,6
+19-1029.01,Biology,O*NET Knowledge,Knowledge,Biology,4.93,6.34,4.53,4.93,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Computers and Electronics,O*NET Knowledge,Knowledge,Computers and Electronics,4.7,6.1,4.36,4.7,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,English Language,O*NET Knowledge,Knowledge,English Language,4.37,4.76,3.4,4.37,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Engineering and Technology,O*NET Knowledge,Knowledge,Engineering and Technology,4.35,5.25,3.75,4.35,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Mathematics (knowledge),O*NET Knowledge,Knowledge,Mathematics,4.27,5.23,3.74,4.27,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Chemistry,O*NET Knowledge,Knowledge,Chemistry,3.94,4.23,3.02,3.94,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Reading Comprehension,O*NET Skill,Essential Skill,Reading Comprehension,4.38,5.12,3.66,4.38,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Active Listening,O*NET Skill,Essential Skill,Active Listening,4.0,4.5,3.21,4.0,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Critical Thinking,O*NET Skill,Essential Skill,Critical Thinking,4.0,4.75,3.39,4.0,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Science,O*NET Skill,Essential Skill,Science,4.0,4.25,3.04,4.0,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Speaking,O*NET Skill,Essential Skill,Speaking,4.0,4.5,3.21,4.0,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Writing,O*NET Skill,Essential Skill,Writing,4.0,4.88,3.49,4.0,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Complex Problem Solving,O*NET Skill,Transferable Skill,Complex Problem Solving,4.0,4.38,3.13,4.0,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Active Learning,O*NET Skill,Essential Skill,Active Learning,3.88,4.38,3.13,3.88,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Mathematics (skill),O*NET Skill,Essential Skill,Mathematics,3.88,4.38,3.13,3.88,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Judgment and Decision Making,O*NET Skill,Transferable Skill,Judgment and Decision Making,3.75,4.5,3.21,3.75,,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,AWS,O*NET Technology,Software Skill,Amazon Web Services AWS software,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Bash,O*NET Technology,Software Skill,Bash,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,C,O*NET Technology,Software Skill,C,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,C++,O*NET Technology,Software Skill,C++,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Docker,O*NET Technology,Software Skill,Docker,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Git,O*NET Technology,Software Skill,Git,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Linux,O*NET Technology,Software Skill,Linux,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Java,O*NET Technology,Software Skill,Oracle Java,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Python,O*NET Technology,Software Skill,Python,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,R,O*NET Technology,Software Skill,R,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,SQL,O*NET Technology,Software Skill,Structured query language SQL,,,3.0,4.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Apache Hadoop,O*NET Technology,Software Skill,Apache Hadoop,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,C#,O*NET Technology,Software Skill,C#,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Django,O*NET Technology,Software Skill,Django,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,HTML,O*NET Technology,Software Skill,Hypertext markup language HTML,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,JavaScript,O*NET Technology,Software Skill,JavaScript,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Microsoft Azure,O*NET Technology,Software Skill,Microsoft Azure software,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Microsoft Excel,O*NET Technology,Software Skill,Microsoft Excel,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Microsoft SQL Server,O*NET Technology,Software Skill,Microsoft SQL Server,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,MySQL,O*NET Technology,Software Skill,MySQL,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Oracle Database,O*NET Technology,Software Skill,Oracle Database,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,PostgreSQL,O*NET Technology,Software Skill,PostgreSQL,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
+19-1029.01,Tableau,O*NET Technology,Software Skill,Tableau,,,3.0,3.0,1.0,Bioinformatics Scientists,2.51,5.04,1.26,7.0,3.81,1.64,8
