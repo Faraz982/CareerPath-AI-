@@ -1,8 +1,3 @@
-"""CareerPath AI — polished Streamlit interface.
-
-The recommendation algorithm and dataset remain unchanged in recommendation.py.
-This file only handles navigation, profile input, and presentation.
-"""
 import pandas as pd
 import streamlit as st
 
